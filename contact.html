@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us | Four Seasons Property Care</title>
+<meta name="description" content="Get in touch with Four Seasons Property Care for lawn mowing or snow shoveling." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <clipPath id="clip4"><circle cx="20" cy="20" r="19"/></clipPath>
+        <g clip-path="url(#clip4)">
+          <rect x="0" y="0" width="20" height="40" fill="#23422f"/>
+          <rect x="20" y="0" width="20" height="40" fill="#2c4a63"/>
+        </g>
+        <circle cx="20" cy="20" r="19" fill="none" stroke="#efece3" stroke-width="1.5"/>
+        <path d="M12 25c0-6.5 4-12 9-14-1 6.5-2 9.5-2 14a7 7 0 0 1-7 0z" fill="#fbfaf6"/>
+        <g stroke="#fbfaf6" stroke-width="1.6" stroke-linecap="round">
+          <line x1="28" y1="12" x2="28" y2="26"/>
+          <line x1="22" y1="19" x2="34" y2="19"/>
+          <line x1="23.5" y1="14.5" x2="32.5" y2="23.5"/>
+          <line x1="32.5" y1="14.5" x2="23.5" y2="23.5"/>
+        </g>
+      </svg>
+      <span class="brand-name">Four Seasons Property Care<span>Chua &amp; Chua, since 2026</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 5h16M2 10h16M2 15h16" stroke="#22241f" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html" class="active cta">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section" style="padding-bottom:0">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--forest)">Contact</span>
+    <h1 style="max-width:16ch">Let's get your property taken care of.</h1>
+    <p style="font-size:1.05rem;max-width:60ch">Send your address and what you need, and Christopher or Jaime will follow up directly.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <div class="item">
+          <span class="label">Phone</span>
+          <span class="value">(XXX) XXX-XXXX <em style="font-style:normal;color:var(--charcoal-soft);font-size:0.85rem">— add your number</em></span>
+        </div>
+        <div class="item">
+          <span class="label">Email</span>
+          <span class="value">[email protected] <em style="font-style:normal;color:var(--charcoal-soft);font-size:0.85rem">— add your email</em></span>
+        </div>
+        <div class="item">
+          <span class="label">Service area</span>
+          <span class="value">Toronto and surrounding neighborhoods</span>
+        </div>
+        <div class="item">
+          <span class="label">Response time</span>
+          <span class="value">Usually same day</span>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <div class="form-success" role="status"></div>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="field">
+          <label for="address">Property address</label>
+          <input type="text" id="address" name="address" />
+        </div>
+        <div class="field">
+          <label for="service">What do you need?</label>
+          <select id="service" name="service">
+            <option value="mowing">Lawn mowing</option>
+            <option value="snow">Snow shoveling</option>
+            <option value="both">Both / not sure</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Property size, frequency you're after, any details that help us quote it."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="form-note">This form doesn't send to an inbox yet — once connected to a real email or form service it'll deliver here automatically. Until then, please also reach out by phone or email above.</p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="fine">© <span data-year>2026</span> Four Seasons Property Care — Christopher &amp; Jaime Chua</span>
+    <div class="foot-links">
+      <a href="about.html">About</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
